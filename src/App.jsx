@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import './App.css';
 import TodoForm from './components/TodoForm.jsx';
+import TodoItem from './components/TodoItem.jsx';
 import { TodoProvider } from './context/TodoContext.js';
 
 
@@ -43,6 +44,11 @@ function App() {
 					</div>
 					<div className="flex flex-wrap gap-y-3">
 						{/*Loop and Add TodoItem here */}
+						{todos.map((todo) => (
+							<div key={todo.id} className='w-full'>
+								<TodoItem todo={todo} />
+							</div>
+						))}
 					</div>
 				</div>
 			</div>
