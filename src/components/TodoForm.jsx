@@ -11,7 +11,7 @@ function TodoForm() {
         if(!todo) return;
 
         addTodo({todo, checked: false});
-        
+        setTodo("");
     }
 
     return (
